@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gourmet Delights - Black & Gold Theme</title>
+    <link rel="stylesheet" href="slide.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="slideshow-container">
+        <div class="slides" id="slides">
+            <!-- Slide 1 -->
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c" alt="Gourmet Dish 1">
+                <div class="slide-content">
+                    <h2 class="slide-title">Truffle Infused Risotto</h2>
+                    <p class="slide-desc">Creamy Arborio rice cooked to perfection with white truffle oil and wild mushrooms, finished with aged Parmesan.</p>
+                    <button class="explore-btn">Explore Recipe</button>
+                </div>
+            </div>
+            
+            <!-- Slide 2 -->
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd" alt="Gourmet Dish 2">
+                <div class="slide-content">
+                    <h2 class="slide-title">Golden Beet Salad</h2>
+                    <p class="slide-desc">Roasted golden beets with goat cheese, candied walnuts, and balsamic reduction on a bed of arugula.</p>
+                    <button class="explore-btn">Explore Recipe</button>
+                </div>
+            </div>
+            
+            <!-- Slide 3 -->
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288" alt="Gourmet Dish 3">
+                <div class="slide-content">
+                    <h2 class="slide-title">Seared Scallops</h2>
+                    <p class="slide-desc">Perfectly caramelized scallops served with saffron-infused cauliflower puree and microgreens.</p>
+                    <button class="explore-btn">Explore Recipe</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Navigation arrows -->
+        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        
+        <!-- Dots navigation -->
+        <div class="dots-container">
+            <span class="dot active" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+        </div>
+    </div>
+
+    <script src="slide.js"></script>
+</body>
+</html>

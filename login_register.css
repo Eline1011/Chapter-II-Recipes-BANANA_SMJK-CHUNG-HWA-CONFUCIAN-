@@ -1,0 +1,136 @@
+/* Base Styles */
+:root {
+    --gold: #D4AF37;
+    --dark-gold: #996515;
+    --black: #121212;
+    --light-black: #1E1E1E;
+    --white: #F5F5F5;
+    --gray: #333333;
+    box-sizing: inherit;
+}
+
+html {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--black);
+    color: var(--white);
+    line-height: 1.6;
+}
+
+/* Button Styles */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.gold-btn {
+    background-color: var(--gold);
+    color: var(--black);
+}
+
+.gold-btn:hover {
+    background-color: var(--dark-gold);
+    transform: translateY(-2px);
+}
+
+.black-btn {
+    background-color: var(--black);
+    color: var(--gold);
+    border: 1px solid var(--gold);
+}
+
+.black-btn:hover {
+    background-color: var(--gray);
+    transform: translateY(-2px);
+}
+
+/* Auth Pages */
+.auth-page {
+    background: var(--black);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.auth-container {
+    background: var(--light-black);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+    width: 100%;
+    max-width: 400px;
+    border: 1px solid var(--gold);
+}
+
+.auth-container h2 {
+    color: var(--gold);
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.logo {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.logo img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--gold);
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--gold);
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--gray);
+    border-radius: 5px;
+    background: var(--black);
+    color: var(--white);
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: var(--gold);
+}
+
+.auth-container p {
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.auth-container a {
+    color: var(--gold);
+    text-decoration: none;
+}
+
+.auth-container a:hover {
+    text-decoration: underline;
+}
